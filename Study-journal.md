@@ -8,3 +8,11 @@
 
 
 # vue
+
+ * [뷰 설치](https://velog.io/@armton/VueJS-vuecli-3.x-%EC%9D%B4%EC%83%81-%EC%84%A4%EC%B9%98)
+```npm i -g @vue/cli```
+ * [뷰 프로젝트 생성](https://velog.io/@armton/VueJS-vue-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%83%9D%EC%84%B1vuecli-3.x-%EC%9D%B4%EC%83%81)
+```$ vue create 프로젝트명```
+ * 뷰 서버 실행
+```npm run serve ```
+# git
