@@ -6,7 +6,7 @@
 
 # express
  * [생활코딩express](https://opentutorials.org/course/3370)
-
+ * [express 프로젝트 생성기](https://expressjs.com/ko/starter/generator.html)
 # vue
 
  * [뷰 설치](https://velog.io/@armton/VueJS-vuecli-3.x-%EC%9D%B4%EC%83%81-%EC%84%A4%EC%B9%98)
