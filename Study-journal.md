@@ -8,7 +8,7 @@
  * [생활코딩express](https://opentutorials.org/course/3370)
  * [express 프로젝트 생성기](https://expressjs.com/ko/starter/generator.html)
 
- * [express 생활코딩 따라 진행 및 내용정리](https://www.notion.so/express-6ef819667f2b4416a25655e1d5adcfae) 
+ * wonhn - [express 생활코딩 따라 진행 및 내용정리](https://www.notion.so/express-6ef819667f2b4416a25655e1d5adcfae) 
 # vue
 
  * [뷰 설치](https://velog.io/@armton/VueJS-vuecli-3.x-%EC%9D%B4%EC%83%81-%EC%84%A4%EC%B9%98)
