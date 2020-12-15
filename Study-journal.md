@@ -15,7 +15,7 @@
 ```npm i -g @vue/cli```
  * [뷰 프로젝트 생성](https://velog.io/@armton/VueJS-vue-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%83%9D%EC%84%B1vuecli-3.x-%EC%9D%B4%EC%83%81)
 ```$ vue create 프로젝트명```
- * 뷰 서버 실행
+ * 뷰 서버 실행```npm run serve ```
  * [뷰 가이드](https://kr.vuejs.org/v2/guide/syntax.html)
-```npm run serve ```
+
 # git
