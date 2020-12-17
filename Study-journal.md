@@ -17,5 +17,6 @@
 ```$ vue create 프로젝트명```
  * 뷰 서버 실행```npm run serve ```
  * [뷰 가이드](https://kr.vuejs.org/v2/guide/syntax.html)
+ * [뷰 인프런 무료강의](https://www.inflearn.com/course/web-game-vue/dashboard)
 
 # git
