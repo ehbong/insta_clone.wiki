@@ -31,3 +31,7 @@ Comment 테이블 내용 수정사항
   (추가)Account번호 추가
 
 ------------------------
+
+[comment테이블 설명](https://drive.google.com/file/d/1hO76BnEtpEzzVQFaNG9DaYzWxHptrv7E/view?usp=sharing)
+
+------------------------
