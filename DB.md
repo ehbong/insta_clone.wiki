@@ -33,4 +33,9 @@
 ------------------------
 [comment테이블 설명](https://drive.google.com/file/d/1hO76BnEtpEzzVQFaNG9DaYzWxHptrv7E/view?usp=sharing)
 
+c_seq : 해당 테이블 시퀀스
+a_seq : 댓글 작성자에 해당하는 account테이블의 번호
+b_seq : 댓글이 달려있는 게시판의 board테이블의 번호
+b_c_seq : board테이블 번호에 달려있는 댓글의 순서번호
+b_cc_seq : b_c_seq에 달린 대댓글의 순서번호. 기본값은 1이고 대댓글은 달린 순서대로 번호가 늘어난다. 
 ------------------------
