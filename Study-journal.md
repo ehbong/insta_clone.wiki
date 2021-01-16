@@ -20,3 +20,6 @@
  * [뷰 인프런 무료강의](https://www.inflearn.com/course/web-game-vue/dashboard)
 
 # git
+
+# sequelize
+ * [관계설정 belongsToMany vs hasMany](https://wooooooak.github.io/node.js/2018/11/22/sequelize-1-%EB%8C%80-%EB%8B%A4/)
